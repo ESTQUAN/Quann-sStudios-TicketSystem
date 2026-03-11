@@ -22,8 +22,8 @@ print("╔═══════════════════════�
 print("║   QUANN'S STUDIOS — TICKET SYSTEM   ║")
 print("╚══════════════════════════════════════╝\n")
 
-TOKEN    = input("🔑 Paste your bot token: ").strip()
-GUILD_ID = int(input("🏠 Paste your Server ID: ").strip())
+TOKEN    = os.environ.get("DISCORD_TOKEN", "")
+GUILD_ID = int(os.environ.get("GUILD_ID", "0"))
 
 print("\n⚙️  Finding your existing channels...\n")
 
